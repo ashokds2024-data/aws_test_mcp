@@ -27,7 +27,7 @@ warn()    { echo -e "${YELLOW}[!]${NC} $*"; }
 error()   { echo -e "${RED}[✘]${NC} $*"; exit 1; }
 
 # ── Config ────────────────────────────────────────────────────────────────────
-REPO_URL= "https://github.com/ashokds2024-data/aws_test_mcp.git"
+REPO_URL= "https:/github.com/ashokds2024-data/aws_test_mcp.git"
 APP_DIR="/opt/mcp-server"
 SERVICE_NAME="mcp-server"
 APP_USER="${SUDO_USER:-ubuntu}"
